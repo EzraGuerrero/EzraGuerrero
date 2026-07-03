@@ -32,7 +32,7 @@ Currently transitioning from academic research into industry roles in **bioimage
 
 ## 📫 Let's Connect
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/ezraguerrero/))
+- 💼 [LinkedIn](https://www.linkedin.com/in/ezraguerrero/)
 - 📧 ezra.guerrero.glez@gmail.com
 - 🆔 [ORCID](https://orcid.org/0009-0004-6796-2543)
 
